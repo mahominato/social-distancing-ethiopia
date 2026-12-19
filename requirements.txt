@@ -1,0 +1,11 @@
+geopandas>=1.0
+pyogrio
+libpysal>=4.10
+esda>=2.5
+spreg>=1.5
+scikit-learn>=1.4
+statsmodels>=0.14
+scipy
+matplotlib
+geonamescache>=3.0
+jupyter
